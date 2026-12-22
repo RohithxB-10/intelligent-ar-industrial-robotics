@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated RAG data
+processed/
+vector_store/
+
+# ABB documentation and duplicate backup files
+documents/
+
+# Backup archives
+*.zip
+*.zip.*
+
+# Local debugging backups
+/tests/tests/
