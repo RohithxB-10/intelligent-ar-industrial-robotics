@@ -141,4 +141,4 @@ and gearbox questions with explicit axis wording. Other requests stay local.
 Answers are informational. The assistant does not validate repair procedures.
 
 ### Local OpenRouter fallback
-From this web directory run npm ci, set OPENROUTER_API_KEY in .env.local, then run npm run dev. The Vite development server calls nvidia/nemotron-3.5-lightning:free for uncovered questions. Known fault walkthroughs and metadata work locally. A static-only deployment needs a server implementing POST /api/assistant.
+From this web directory run npm ci, set OPENROUTER_API_KEY in .env.local, then run npm run dev. The Vite development server calls nvidia/nemotron-3.5-lightning:free for uncovered questions. Known fault walkthroughs and metadata work locally. Vercel serves POST /api/assistant through api/assistant.js. Set the Vercel root directory to ai-engine/web and add OPENROUTER_API_KEY to the project environment before deploying.
