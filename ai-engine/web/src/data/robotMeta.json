@@ -1,0 +1,54 @@
+{
+  "robot": {
+    "manufacturer": "ABB",
+    "model": "IRB 2600-20/1.65",
+    "payload_kg": 20,
+    "reach_mm": 1650,
+    "coordinate_system": "Blender"
+  },
+  "joints": [
+    {
+      "id": "J1",
+      "parent": "BASE",
+      "pivot": [0, 0, 0],
+      "axis": "Z",
+      "frame": "global"
+    },
+    {
+      "id": "J2",
+      "parent": "J1",
+      "pivot": [0.15, 0, 0.445],
+      "axis": "Y",
+      "frame": "global"
+    },
+    {
+      "id": "J3",
+      "parent": "J2",
+      "pivot": [0.15, 0, 1.145],
+      "axis": "Y",
+      "frame": "global"
+    },
+    {
+      "id": "J4",
+      "parent": "J3",
+      "pivot": [0.945, 0, 1.26],
+      "axis": "X",
+      "frame": "local"
+    },
+    {
+      "id": "J5",
+      "parent": "J4",
+      "pivot": [0.945, 0, 1.26],
+      "axis": "Y",
+      "frame": "global"
+    },
+    {
+      "id": "J6",
+      "parent": "J5",
+      "pivot": [0.945, 0, 1.26],
+      "axis": "X",
+      "frame": "local"
+    }
+  ],
+  "joint_limits": "pending_manufacturer_verification"
+}

@@ -1,0 +1,82 @@
+.field-ar { position:fixed; inset:0; z-index:10000; color:white; background:transparent; font:600 15px/1.35 Inter,system-ui; user-select:none; touch-action:none }
+.field-view { position:absolute; inset:0; overflow:hidden }
+.field-top,.field-controls,.field-info { position:absolute; left:4%; right:4% }
+.field-top,.field-actions { display:flex; align-items:center; justify-content:space-between; gap:8px }
+.field-top { top:max(12px,env(safe-area-inset-top)) }
+.field-top strong { background:#121818ec; color:#ffce70; font-size:13px; padding:10px 14px; border-radius:30px }
+.field-info { top:calc(max(12px,env(safe-area-inset-top)) + 52px); padding:12px 16px; background:#101316eb; border-radius:16px; pointer-events:none }
+.field-info b { display:block; font-size:17px }
+.field-info span { display:block; color:#e4e8e7; font-size:14px; font-weight:500; margin-top:4px }
+.field-controls { bottom:max(16px,env(safe-area-inset-bottom)) }
+.field-parts:not(:empty) { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:8px }
+.field-ar button { border-radius:14px; padding:14px 8px; background:#101316f5; border:1px solid #ffffff40; color:white; font:inherit }
+.field-top button { padding:10px 16px }
+.field-actions button { flex:1 }
+.field-actions button:first-child:not(:last-child),.field-ar button:active { color:#171717; background:#ffbf4b }
+.field-marker,.field-view i { position:absolute; left:0; top:0; pointer-events:none; will-change:transform }
+.field-marker::before,.field-view i { content:''; position:absolute; margin:-9px; width:18px; height:18px; background:#ffb739; border:3px solid white; border-radius:50%; box-shadow:0 1px 6px #0009 }
+.field-view i { opacity:0; width:40px; height:40px; margin:-20px; background:#ffb73975 }
+.field-marker span { position:absolute; border-radius:9px; background:#14171bf5; border:1px solid #ffbf4b; padding:6px 9px; white-space:nowrap; font-size:14px; box-shadow:0 2px 5px #0005 }
+@media (max-height:500px) {
+  .field-info { top:12px; left:32%; right:24%; padding:8px }
+  .field-parts:not(:empty) { grid-template-columns:repeat(3,1fr) }
+  .field-ar button { padding:9px }
+}
+.field-outline { position:absolute; inset:0; width:100%; height:100%; pointer-events:none }
+.tracing .field-view::after {
+  content:''; position:absolute; left:50%; top:50%; width:32px; height:32px;
+  transform:translate(-50%,-50%); border:2px solid white; border-radius:50%;
+  background:radial-gradient(circle,#fff 0 3px,#142632 3px 4px,transparent 4px);
+  box-shadow:0 0 0 1px #10253099,inset 0 0 0 1px #10253099; pointer-events:none;
+}
+.tracing.bad-aim .field-view::after { border-color:#ff785a }
+.tracing .field-marker { opacity:.45 }
+.tracing .field-actions button:first-child { background:#101316ed; color:white }
+.field-actions .field-add { flex:none; border-radius:50%; width:72px; height:72px; padding:0; font:400 44px/1 system-ui; background:#fff; color:#101316; border:4px solid #182427; box-shadow:0 0 0 2px white; margin:0 10px }
+.field-actions .field-add:active { background:#ffbf4b; transform:scale(.95) }
+.field-actions button:disabled { opacity:.55 }
+.field-top button[hidden] { display:none }
+.field-live .field-marker span { pointer-events:auto }
+.tracing.corner-ready .field-view::after { border-color:#55ffad; box-shadow:0 0 0 2px #093c30,0 0 12px #41ed9d } 
+.tracing.corner-ready .field-add { background:#55ffad }
+.scan-library {margin:auto;width:min(94vw,430px);max-height:90dvh;overflow:auto;padding:22px;background:#f8f8f5;color:#192322;border:0;border-radius:24px;font:500 14px/1.45 Inter,system-ui;box-shadow:0 18px 60px #10191933}
+.scan-library::backdrop {background:#0c1519a8}
+.scan-library header,.scan-row,.scan-toggle,.marker-help {display:flex;align-items:center;justify-content:space-between;gap:10px}
+.scan-library h2 {font-size:26px;font-weight:700;letter-spacing:-1px}
+.scan-library small {display:block;color:#546463;font-size:12px}
+.scan-library header small {font:600 11px monospace;letter-spacing:1.5px}
+.scan-library button {cursor:pointer}
+.scan-library header button {background:#e6ebe8;border-radius:50%;width:38px;height:38px;font-size:22px}
+.scan-library section {max-height:25dvh;overflow:auto;margin-top:12px}
+.scan-row {background:white;width:100%;padding:12px;text-align:left;border:1px solid #d7dfdc;border-radius:14px;margin-bottom:6px}
+.scan-row span {overflow-wrap:anywhere;min-width:0;flex:1}
+.scan-library form {display:grid;gap:12px;margin-top:16px;border-top:1px solid #d7dfdc;padding-top:16px}
+.scan-library input {margin-top:6px;width:100%;font-size:16px;border:1px solid #c7d2cd;border-radius:12px;padding:10px}
+.scan-toggle {background:#e5eae7;padding:4px;border-radius:14px}
+.scan-toggle button {flex:1;padding:11px 0;border-radius:11px}
+.scan-toggle [aria-pressed=true] {background:#142623;color:white}
+.scan-library p {color:#455751;font-size:13px}
+.scan-library [role=alert] {color:#a93816}
+.marker-help img {width:86px;flex:none}
+.marker-help a {color:#006353;text-decoration:underline;font-weight:700}
+.scan-start {background:#ffc150;border-radius:14px;padding:14px;font-weight:700}
+.scan-library form small {text-align:center}
+.field-camera {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.field-ar {--glass:#101d21ed;--mint:#76eed1;font-family:Inter,system-ui}
+.field-ar .field-top {gap:5px}
+.field-ar .field-top strong {color:var(--mint);background:var(--glass);font:600 12px monospace;letter-spacing:.4px;padding:11px}
+.field-status {position:absolute;top:calc(max(12px,env(safe-area-inset-top)) + 50px);left:4%;max-width:92%;padding:6px 12px;background:var(--glass);border-radius:10px;color:white;pointer-events:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px}
+.field-status::before {content:'';display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:#ffc150}
+.field-status.locked::before {background:var(--mint)}
+.field-ar .field-info {top:calc(max(12px,env(safe-area-inset-top)) + 87px);background:var(--glass);border:1px solid #ffffff29;box-shadow:0 6px 16px #0002}
+.field-ar .field-info b {color:#fff;font-size:16px}
+.field-ar .field-info span {color:#d7e7e5;font-size:13px}
+.field-controls {padding:7px;background:var(--glass);border:1px solid #ffffff26;border-radius:22px}
+.field-controls button {font-size:14px;background:#27383c;border-color:transparent;padding:14px 6px}
+.field-actions button:first-child:not(:last-child):not(:disabled) {background:var(--mint);color:#102a24}
+.field-ar .field-marker span {background:#0e2024f5;border-color:#76eed1}
+.field-ar .field-marker::before {background:#35dbb6}
+@media(max-height:510px){.field-ar .field-info {top:60px;left:45%;right:3%}.field-status{max-width:39%}.field-controls{padding:4px}.field-controls button{padding:8px}}
+.scan-library .tag-check {display:flex;align-items:center;gap:10px;font-size:13px}
+.scan-library .tag-check input {width:18px;height:18px;margin:0;accent-color:#006353}
+.scan-library .tag-option {display:block;color:#006353;font-size:13px;margin:0 0 10px auto;padding:4px 10px;text-decoration:underline}

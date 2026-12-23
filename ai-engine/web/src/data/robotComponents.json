@@ -1,0 +1,1134 @@
+{
+  "model": "ABB IRB 2600-20/1.65 (detailed x-ray GLB)",
+  "basis_legend": {
+    "manual": "part/quantity documented in ABB IRB 2600 product manual 3HAC035504",
+    "schematic": "representative geometry or placement; not ABB data"
+  },
+  "sources": [
+    "ABB IRB 2600 Product manual 3HAC035504-001 (rev G / AD) - https://www.manualslib.com/manual/1599626/Abb-Irb-2600.html",
+    "ABB IRB 2600 datasheet - https://library.e.abb.com/public/c9abe2862a7d4d588a7cbef0fa98cfa4/IRB%202600_datasheet_20231206.pdf"
+  ],
+  "components": [
+    {
+      "name": "J1_gearbox_mount_flange",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: base is bolted to the axis-1 gearbox with 24 x M8x40 (12.9) + washers; O-ring D220x5; bottom cover plate with 5 x M6x16",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J1_bolts_base_to_gearbox",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: base is bolted to the axis-1 gearbox with 24 x M8x40 (12.9) + washers; O-ring D220x5; bottom cover plate with 5 x M6x16",
+      "fastener": true,
+      "count": 24,
+      "spec": "24 x M8x40"
+    },
+    {
+      "name": "J1_oring_D220x5",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: base is bolted to the axis-1 gearbox with 24 x M8x40 (12.9) + washers; O-ring D220x5; bottom cover plate with 5 x M6x16",
+      "material": "Rubber_Black"
+    },
+    {
+      "name": "J1_base_cover_plate",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: base is bolted to the axis-1 gearbox with 24 x M8x40 (12.9) + washers; O-ring D220x5; bottom cover plate with 5 x M6x16",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J1_bolts_cover_plate",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: base is bolted to the axis-1 gearbox with 24 x M8x40 (12.9) + washers; O-ring D220x5; bottom cover plate with 5 x M6x16",
+      "fastener": true,
+      "count": 5,
+      "spec": "5 x M6x16"
+    },
+    {
+      "name": "J1_gearbox_housing",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Representative axis-1 drive: ABB does not publish internal dimensions; sized to fit the shell",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J1_gearbox_cap_ring",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Representative axis-1 drive: ABB does not publish internal dimensions; sized to fit the shell",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J1_gearbox_input_shaft",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Representative axis-1 drive: ABB does not publish internal dimensions; sized to fit the shell",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J1_input_hub",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Representative axis-1 drive: ABB does not publish internal dimensions; sized to fit the shell",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J1_input_gear_65T",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Representative axis-1 drive: ABB does not publish internal dimensions; sized to fit the shell",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J1_oil_plug_fill",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: oil plugs with sealing washers on the axis-1 gearbox",
+      "material": "Aluminium+Gear_Gold"
+    },
+    {
+      "name": "J1_oil_plug_drain",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: oil plugs with sealing washers on the axis-1 gearbox",
+      "material": "Aluminium+Gear_Gold"
+    },
+    {
+      "name": "J1_motor_housing",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "Motor_Blue"
+    },
+    {
+      "name": "J1_motor_windings",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "Copper"
+    },
+    {
+      "name": "J1_motor_endcap",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J1_motor_brake",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J1_motor_resolver",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "PCB_Green"
+    },
+    {
+      "name": "J1_motor_shaft",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J1_pinion_20T",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J1_bolts_motor_flange",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "fastener": true,
+      "count": 4,
+      "spec": "4 x M5x12"
+    },
+    {
+      "name": "J1_slewing_bearing",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "Steel_Dark+Steel_Bright+Gear_Gold"
+    },
+    {
+      "name": "J1_output_flange",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "material": "Flange_Red"
+    },
+    {
+      "name": "J1_bolts_slew_outer",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "fastener": true,
+      "count": 12,
+      "spec": "12 x M8x20"
+    },
+    {
+      "name": "J1_bolts_slew_inner",
+      "joint": "J1",
+      "basis": "schematic",
+      "note": "Axis-1 motor drives the gearbox through a pinion (per manual); motor/brake/resolver layout representative",
+      "fastener": true,
+      "count": 10,
+      "spec": "10 x M6x16"
+    },
+    {
+      "name": "J1_stop_pin",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 1 has a fixed mechanical stop plus a stop pin on the frame; extra movable stops are fixed to the base with 2 x M12x40 per lug",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J1_stop_lug_block",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 1 has a fixed mechanical stop plus a stop pin on the frame; extra movable stops are fixed to the base with 2 x M12x40 per lug",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J1_stop_lug_screw_1",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 1 has a fixed mechanical stop plus a stop pin on the frame; extra movable stops are fixed to the base with 2 x M12x40 per lug",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M12x40"
+    },
+    {
+      "name": "J1_stop_lug_screw_2",
+      "joint": "J1",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 1 has a fixed mechanical stop plus a stop pin on the frame; extra movable stops are fixed to the base with 2 x M12x40 per lug",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M12x40"
+    },
+    {
+      "name": "BASE_smb_board",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "PCB_Green"
+    },
+    {
+      "name": "BASE_smb_battery",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "BASE_smb_connector_R1.SMB1-2",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "BASE_smb_connector_R1.SMB3-6",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "BASE_smb_connector_R2.SMB",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "BASE_brake_release_unit",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "BASE_brake_release_button_1",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "BASE_brake_release_button_2",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "BASE_brake_release_button_3",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Flange_Red"
+    },
+    {
+      "name": "BASE_rear_cover_plate",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "material": "Aluminium"
+    },
+    {
+      "name": "BASE_bolts_rear_cover",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: SMB (serial measurement board) sits in the base below the brake release unit; connectors R1.SMB1-2, R1.SMB3-6, R2.SMB; battery; base cover with 6 screws",
+      "fastener": true,
+      "count": 6,
+      "spec": "6 x M6x14"
+    },
+    {
+      "name": "BASE_foot_bolt_M16x60_-0.16_0.2165",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: robot is fixed to the foundation with 4 x M16x60 (8.8) screws and 17x30x3 washers, 200 Nm; 433 mm dimension on the mounting plan (bolt width taken from it; front/rear positions fitted to this model's base outline)",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M16x60"
+    },
+    {
+      "name": "BASE_foot_bolt_M16x60_-0.16_-0.2165",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: robot is fixed to the foundation with 4 x M16x60 (8.8) screws and 17x30x3 washers, 200 Nm; 433 mm dimension on the mounting plan (bolt width taken from it; front/rear positions fitted to this model's base outline)",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M16x60"
+    },
+    {
+      "name": "BASE_foot_bolt_M16x60_0.08_0.2165",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: robot is fixed to the foundation with 4 x M16x60 (8.8) screws and 17x30x3 washers, 200 Nm; 433 mm dimension on the mounting plan (bolt width taken from it; front/rear positions fitted to this model's base outline)",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M16x60"
+    },
+    {
+      "name": "BASE_foot_bolt_M16x60_0.08_-0.2165",
+      "joint": "BASE",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: robot is fixed to the foundation with 4 x M16x60 (8.8) screws and 17x30x3 washers, 200 Nm; 433 mm dimension on the mounting plan (bolt width taken from it; front/rear positions fitted to this model's base outline)",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M16x60"
+    },
+    {
+      "name": "J2_gearbox_housing",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J2_gearbox_mount_flange",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J2_bolts_gearbox_mount",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "fastener": true,
+      "count": 12,
+      "spec": "12 x M6x16"
+    },
+    {
+      "name": "J2_input_shaft",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J2_coupling",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J2_motor_mount_flange",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J2_bolts_motor_mount",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "fastener": true,
+      "count": 6,
+      "spec": "6 x M5x12"
+    },
+    {
+      "name": "J2_motor_housing",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "Motor_Blue"
+    },
+    {
+      "name": "J2_motor_windings",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "Copper"
+    },
+    {
+      "name": "J2_motor_brake",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J2_motor_resolver",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative axis-2 drive; manual confirms gearbox with oil plugs, motor with pinion, and 2 dampers",
+      "material": "PCB_Green"
+    },
+    {
+      "name": "J2_oil_plug_fill",
+      "joint": "J2",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: oil plugs with sealing washers on the axis-2 gearbox",
+      "material": "Aluminium+Gear_Gold"
+    },
+    {
+      "name": "J2_oil_plug_drain",
+      "joint": "J2",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: oil plugs with sealing washers on the axis-2 gearbox",
+      "material": "Aluminium+Gear_Gold"
+    },
+    {
+      "name": "J2_output_flange",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative output side of axis 2",
+      "material": "Flange_Red"
+    },
+    {
+      "name": "J2_bolts_output",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative output side of axis 2",
+      "fastener": true,
+      "count": 12,
+      "spec": "12 x M6x16"
+    },
+    {
+      "name": "J2_output_bearing",
+      "joint": "J2",
+      "basis": "schematic",
+      "note": "Representative output side of axis 2",
+      "material": "Steel_Dark+Steel_Bright+Gear_Gold"
+    },
+    {
+      "name": "J2_damper_1_rubber",
+      "joint": "J2",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 2 has 2 dampers (end-stop bumpers)",
+      "material": "Damper_Yellow"
+    },
+    {
+      "name": "J2_damper_1_screw",
+      "joint": "J2",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 2 has 2 dampers (end-stop bumpers)",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M8x20"
+    },
+    {
+      "name": "J2_damper_2_rubber",
+      "joint": "J2",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 2 has 2 dampers (end-stop bumpers)",
+      "material": "Damper_Yellow"
+    },
+    {
+      "name": "J2_damper_2_screw",
+      "joint": "J2",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 2 has 2 dampers (end-stop bumpers)",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M8x20"
+    },
+    {
+      "name": "J3_motor_housing",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "material": "Motor_Blue"
+    },
+    {
+      "name": "J3_motor_windings",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "material": "Copper"
+    },
+    {
+      "name": "J3_motor_brake",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J3_motor_resolver",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "material": "PCB_Green"
+    },
+    {
+      "name": "J3_coupling",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J3_input_shaft",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J3_gearbox_housing",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J3_gearbox_flange",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J3_bolts_gearbox_flange",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative axis-3 drive; manual confirms a separate axis-3 motor, gearbox with oil, and 2 dampers",
+      "fastener": true,
+      "count": 10,
+      "spec": "10 x M6x16"
+    },
+    {
+      "name": "J3_oil_plug_fill",
+      "joint": "J3",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: oil level inspection / oil plugs for the axis-3 gearbox",
+      "material": "Aluminium+Gear_Gold"
+    },
+    {
+      "name": "J3_oil_plug_drain",
+      "joint": "J3",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: oil level inspection / oil plugs for the axis-3 gearbox",
+      "material": "Aluminium+Gear_Gold"
+    },
+    {
+      "name": "J3_output_ring",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative output side of axis 3",
+      "material": "Flange_Red"
+    },
+    {
+      "name": "J3_bolts_output_ring",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative output side of axis 3",
+      "fastener": true,
+      "count": 10,
+      "spec": "10 x M6x16"
+    },
+    {
+      "name": "J3_outer_bearing",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative output side of axis 3",
+      "material": "Steel_Dark+Steel_Bright+Gear_Gold"
+    },
+    {
+      "name": "J3_outer_cover",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative output side of axis 3",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J3_bolts_cover",
+      "joint": "J3",
+      "basis": "schematic",
+      "note": "Representative output side of axis 3",
+      "fastener": true,
+      "count": 8,
+      "spec": "8 x M5x12"
+    },
+    {
+      "name": "J3_damper_1_rubber",
+      "joint": "J3",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 3 has 2 dampers",
+      "material": "Damper_Yellow"
+    },
+    {
+      "name": "J3_damper_1_screw",
+      "joint": "J3",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 3 has 2 dampers",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M8x20"
+    },
+    {
+      "name": "J3_damper_2_rubber",
+      "joint": "J3",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 3 has 2 dampers",
+      "material": "Damper_Yellow"
+    },
+    {
+      "name": "J3_damper_2_screw",
+      "joint": "J3",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 3 has 2 dampers",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M8x20"
+    },
+    {
+      "name": "J6_motor_housing",
+      "joint": "J6",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-6 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Motor_Blue"
+    },
+    {
+      "name": "J6_motor_windings",
+      "joint": "J6",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-6 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Copper"
+    },
+    {
+      "name": "J6_motor_brake",
+      "joint": "J6",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-6 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J6_motor_resolver_cap",
+      "joint": "J6",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-6 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "PCB_Green"
+    },
+    {
+      "name": "J6_motor_mount_flange",
+      "joint": "J6",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-6 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J6_motor_oring",
+      "joint": "J6",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-6 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Rubber_Black"
+    },
+    {
+      "name": "J6_bolts_motor_mount",
+      "joint": "J6",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-6 motor on armhouse (O-ring + 4 attachment screws)",
+      "fastener": true,
+      "count": 4,
+      "spec": "4 x M6x16"
+    },
+    {
+      "name": "J6_motor_shaft",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J6_motor_pinion_10T",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J6_stage_gear_47T",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J5_motor_housing",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-5 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Motor_Blue"
+    },
+    {
+      "name": "J5_motor_windings",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-5 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Copper"
+    },
+    {
+      "name": "J5_motor_brake",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-5 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J5_motor_resolver_cap",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-5 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "PCB_Green"
+    },
+    {
+      "name": "J5_motor_mount_flange",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-5 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J5_motor_oring",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-5 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Rubber_Black"
+    },
+    {
+      "name": "J5_bolts_motor_mount",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-5 motor on armhouse (O-ring + 4 attachment screws)",
+      "fastener": true,
+      "count": 4,
+      "spec": "4 x M6x16"
+    },
+    {
+      "name": "J5_motor_shaft",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J5_motor_pinion_15T",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J5_stage_gear_54T",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J4_motor_housing",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-4 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Motor_Blue"
+    },
+    {
+      "name": "J4_motor_windings",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-4 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Copper"
+    },
+    {
+      "name": "J4_motor_brake",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-4 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J4_motor_resolver_cap",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-4 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "PCB_Green"
+    },
+    {
+      "name": "J4_motor_mount_flange",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-4 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J4_motor_oring",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-4 motor on armhouse (O-ring + 4 attachment screws)",
+      "material": "Rubber_Black"
+    },
+    {
+      "name": "J4_bolts_motor_mount",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis-4 motor on armhouse (O-ring + 4 attachment screws)",
+      "fastener": true,
+      "count": 4,
+      "spec": "4 x M6x16"
+    },
+    {
+      "name": "J4_motor_shaft",
+      "joint": "J4",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J4_motor_pinion_19T",
+      "joint": "J4",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J4_stage_gear_73T",
+      "joint": "J4",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J6_drive_shaft_axis6",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J5_drive_sleeve_axis5",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J4_tubular_shaft_axis4",
+      "joint": "J4",
+      "basis": "schematic",
+      "note": "Gear train between motor and tubular shaft is schematic (stage layout/ratios not published)",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J4_tubular_unit_flange",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: tubular shaft unit (30 kg) is bolted to the armhouse with 6+6 M8x35 screws + washers and located by 2 parallel pins M8x16 m6",
+      "material": "Flange_Red"
+    },
+    {
+      "name": "J4_bolts_tubular_unit_outer_ring",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: tubular shaft unit (30 kg) is bolted to the armhouse with 6+6 M8x35 screws + washers and located by 2 parallel pins M8x16 m6",
+      "fastener": true,
+      "count": 6,
+      "spec": "6 x M8x35"
+    },
+    {
+      "name": "J4_bolts_tubular_unit_inner_ring",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: tubular shaft unit (30 kg) is bolted to the armhouse with 6+6 M8x35 screws + washers and located by 2 parallel pins M8x16 m6",
+      "fastener": true,
+      "count": 6,
+      "spec": "6 x M8x35"
+    },
+    {
+      "name": "J4_parallel_pins",
+      "joint": "J4",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: tubular shaft unit (30 kg) is bolted to the armhouse with 6+6 M8x35 screws + washers and located by 2 parallel pins M8x16 m6",
+      "count": 2,
+      "spec": "2 x parallel pin M8x16"
+    },
+    {
+      "name": "J5_wrist_unit_mount_ring",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: wrist unit is fitted with 5 conical spring washers 8.4x18x2 and screws, plus an O-ring",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J5_bolts_wrist_mount",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: wrist unit is fitted with 5 conical spring washers 8.4x18x2 and screws, plus an O-ring",
+      "fastener": true,
+      "count": 5,
+      "spec": "5 x M8x20"
+    },
+    {
+      "name": "J5_conical_washers_5x",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: wrist unit is fitted with 5 conical spring washers 8.4x18x2 and screws, plus an O-ring",
+      "spec": "5 x conical spring washer 8.4x18x2",
+      "count": 5
+    },
+    {
+      "name": "J5_wrist_oring",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: wrist unit is fitted with 5 conical spring washers 8.4x18x2 and screws, plus an O-ring",
+      "material": "Rubber_Black"
+    },
+    {
+      "name": "J4_support_bearing_rear",
+      "joint": "J4",
+      "basis": "schematic",
+      "note": "Bearings supporting the tubular shaft (positions representative)",
+      "material": "Steel_Dark+Steel_Bright+Gear_Gold"
+    },
+    {
+      "name": "J4_support_bearing_front",
+      "joint": "J4",
+      "basis": "schematic",
+      "note": "Bearings supporting the tubular shaft (positions representative)",
+      "material": "Steel_Dark+Steel_Bright+Gear_Gold"
+    },
+    {
+      "name": "J4_oil_plug",
+      "joint": "J4",
+      "basis": "schematic",
+      "note": "Axis-4 gearbox oil plug (manual confirms an oil-filled axis-4 gearbox)",
+      "material": "Aluminium+Gear_Gold"
+    },
+    {
+      "name": "J5_damper_rubber",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 5 has a damper (standard upper arm)",
+      "material": "Damper_Yellow"
+    },
+    {
+      "name": "J5_damper_screw",
+      "joint": "J5",
+      "basis": "manual",
+      "note": "ABB IRB 2600 product manual 3HAC035504: axis 5 has a damper (standard upper arm)",
+      "fastener": true,
+      "count": 1,
+      "spec": "1 x M8x20"
+    },
+    {
+      "name": "J5_gearbox_housing",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J5_gearbox_flange",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Aluminium"
+    },
+    {
+      "name": "J5_bolts_gearbox_flange",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "fastener": true,
+      "count": 6,
+      "spec": "6 x M4x10"
+    },
+    {
+      "name": "J5_oil_plug",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Aluminium+Gear_Gold"
+    },
+    {
+      "name": "J5_bearing",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Steel_Dark+Steel_Bright+Gear_Gold"
+    },
+    {
+      "name": "J5_bearing_cap",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J5_bolts_bearing_cap",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "fastener": true,
+      "count": 6,
+      "spec": "6 x M4x10"
+    },
+    {
+      "name": "J5_bevel_pinion",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J5_through_shaft",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J5_bevel_gear",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Gear_Gold"
+    },
+    {
+      "name": "J5_output_disc_front",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Flange_Red"
+    },
+    {
+      "name": "J5_output_disc_back",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "material": "Flange_Red"
+    },
+    {
+      "name": "J5_bolts_output_disc",
+      "joint": "J5",
+      "basis": "schematic",
+      "note": "Representative wrist (axes 5-6 share an oil-filled wrist gearbox per manual); the axis-6 bevel transfer is shown as a straight-through shaft",
+      "fastener": true,
+      "count": 6,
+      "spec": "6 x M4x10"
+    },
+    {
+      "name": "J6_gearbox_housing",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Representative axis-6 output and tool flange",
+      "material": "Steel_Dark"
+    },
+    {
+      "name": "J6_input_shaft",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Representative axis-6 output and tool flange",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J6_bearing_ring",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Representative axis-6 output and tool flange",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J6_bolts_bearing",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Representative axis-6 output and tool flange",
+      "fastener": true,
+      "count": 4,
+      "spec": "4 x M3x8"
+    },
+    {
+      "name": "J6_output_shaft",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Representative axis-6 output and tool flange",
+      "material": "Steel_Bright"
+    },
+    {
+      "name": "J6_flange_plate",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Representative axis-6 output and tool flange",
+      "material": "Flange_Red"
+    },
+    {
+      "name": "J6_bolts_tool_flange",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Representative axis-6 output and tool flange",
+      "fastener": true,
+      "count": 4,
+      "spec": "4 x M5x12"
+    },
+    {
+      "name": "J6_dowel_pins",
+      "joint": "J6",
+      "basis": "schematic",
+      "note": "Representative axis-6 output and tool flange",
+      "count": 2,
+      "spec": "2 x parallel pin M6x7"
+    }
+  ]
+}
