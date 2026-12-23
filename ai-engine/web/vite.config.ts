@@ -22,9 +22,9 @@ export default defineConfig(({ mode }) => {
                 method: 'POST', signal: AbortSignal.timeout(45000),
                 headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
                 body: JSON.stringify({
-                  model: 'nvidia/nemotron-3.5-lightning:free', max_tokens: 1100, reasoning: { effort: 'low', exclude: true },
+                  model: 'nvidia/nemotron-3.5-lightning:free', max_tokens: 2000, reasoning: { enabled: false },
                   messages: [
-                    { role: 'system', content: `You are a careful industrial robot troubleshooting guide for an ABB IRB 2600. Give short, numbered diagnostic steps and explain what each result means. Never invent measurements, fault codes, or procedures. For safety critical work, tell the user to stop, follow site lockout/tagout and the manufacturer manual, and involve a qualified technician. State clearly when information is uncertain. Component: ${String(input.component || 'unknown')}. Detail: ${String(input.detail || '')}.` },
+                    { role: 'system', content: `/no_think You are a careful industrial robot troubleshooting guide for an ABB IRB 2600. Give short, numbered diagnostic steps and explain what each result means. Never invent measurements, fault codes, or procedures. For safety critical work, tell the user to stop, follow site lockout/tagout and the manufacturer manual, and involve a qualified technician. State clearly when information is uncertain. Component: ${String(input.component || 'unknown')}. Detail: ${String(input.detail || '')}.` },
                     { role: 'user', content: String(input.question || '').slice(0, 1200) },
                   ],
                 }),
@@ -42,4 +42,5 @@ export default defineConfig(({ mode }) => {
     }],
   }
 })
+
 
